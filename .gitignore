@@ -1,0 +1,130 @@
+# ============================================
+# LLM Expert Journey - .gitignore
+# ============================================
+
+# --------------------------------------------
+# Python
+# --------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# --------------------------------------------
+# Jupyter Notebook
+# --------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --------------------------------------------
+# IDE & Editors
+# --------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# --------------------------------------------
+# OS Generated
+# --------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --------------------------------------------
+# Deep Learning / ML
+# --------------------------------------------
+# Model weights (too large for git)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.h5
+*.pkl
+*.pickle
+
+# Datasets (too large for git)
+data/
+datasets/
+*.csv
+*.parquet
+*.arrow
+
+# Training logs & outputs
+runs/
+logs/
+wandb/
+tensorboard/
+lightning_logs/
+outputs/
+checkpoints/
+
+# Hugging Face cache
+.cache/
+huggingface/
+~/.cache/huggingface/
+
+# --------------------------------------------
+# Environment & Secrets
+# --------------------------------------------
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# --------------------------------------------
+# Temporary & Misc
+# --------------------------------------------
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --------------------------------------------
+# Project Specific
+# --------------------------------------------
+# 如果有特别大的实验结果或临时文件，可以在这里添加
+# experiments/
+# scratch/
+
